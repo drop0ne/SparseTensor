@@ -1,5 +1,11 @@
 # SparseTensor 0.1.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 Store and query zero-based coordinates without allocating the full tensor.
 A constructor takes a shape and an unordered list of coordinate/value pairs.
 It sums repeated coordinates, drops exact zeros and orders the remaining
